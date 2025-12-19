@@ -1,0 +1,2489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabaje con Nosotros | Global Seguros de Vida S.A.</title>
+    <meta name="description" content="Únete al equipo de Global Seguros de Vida. Descubre oportunidades laborales en una empresa líder del sector asegurador en Colombia.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Asap:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <style>
+        :root {
+            --azul-global: #00327D;
+            --rojo-global: #DC2319;
+            --blanco: #FFFFFF;
+            --gris-texto: #666666;
+            --gris-claro: #F5F5F5;
+            --verde-acento: #00A651;
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Asap', sans-serif;
+            color: #333333;
+            line-height: 1.6;
+            background: var(--blanco);
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        /* Header Mejorado con Navegación */
+        .header {
+            background: var(--blanco);
+            border-bottom: 1px solid #E5E7EB;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0, 50, 125, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .header.scrolled {
+            box-shadow: 0 4px 16px rgba(0, 50, 125, 0.15);
+        }
+
+        .header-top {
+            padding: 1.25rem 0;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 40px;
+            width: auto;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .header-link {
+            color: var(--azul-global);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .header-link:hover {
+            background: var(--gris-claro);
+            border-radius: var(--radius-sm);
+        }
+
+        .header-btn {
+            padding: 0.75rem 1.75rem;
+            background: var(--azul-global);
+            color: var(--blanco);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .header-btn:hover {
+            background: #00468F;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 50, 125, 0.25);
+        }
+
+        /* Navegación de secciones */
+        .nav-sections {
+            background: var(--gris-claro);
+            border-top: 1px solid #E5E7EB;
+        }
+
+        .nav-sections-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            gap: 2rem;
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
+
+        .nav-sections-content::-webkit-scrollbar {
+            display: none;
+        }
+
+        .nav-link {
+            padding: 1rem 0;
+            color: var(--gris-texto);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            white-space: nowrap;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--azul-global);
+            border-bottom-color: var(--azul-global);
+        }
+
+        /* Breadcrumbs */
+        .breadcrumbs {
+            background: var(--gris-claro);
+            padding: 1rem 0;
+            font-size: 0.875rem;
+        }
+
+        .breadcrumbs-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--gris-texto);
+        }
+
+        .breadcrumbs a {
+            color: var(--azul-global);
+            text-decoration: none;
+        }
+
+        .breadcrumbs a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, var(--azul-global) 0%, #004A9C 100%);
+            color: var(--blanco);
+            padding: 5rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="pattern" width="40" height="100" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="3" height="20" rx="1.5" fill="rgba(255,255,255,0.05)"/><rect x="8" y="10" width="3" height="15" rx="1.5" fill="rgba(255,255,255,0.05)"/><rect x="16" y="5" width="3" height="25" rx="1.5" fill="rgba(255,255,255,0.05)"/><rect x="24" y="15" width="3" height="18" rx="1.5" fill="rgba(255,255,255,0.05)"/><rect x="32" y="8" width="3" height="22" rx="1.5" fill="rgba(255,255,255,0.05)"/></pattern></defs><rect width="100" height="100" fill="url(%23pattern)"/></svg>');
+            opacity: 0.4;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            opacity: 0.95;
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1.25rem 2.5rem;
+            background: var(--verde-acento);
+            color: var(--blanco);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 166, 81, 0.3);
+        }
+
+        .hero-cta:hover {
+            background: #00B959;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(0, 166, 81, 0.4);
+        }
+
+        /* Quick Stats */
+        .quick-stats {
+            background: var(--blanco);
+            padding: 3rem 0;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        .stats-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--azul-global);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.95rem;
+            color: var(--gris-texto);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Section */
+        .section {
+            padding: 5rem 0;
+        }
+
+        .section-alt {
+            background: var(--gris-claro);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--azul-global);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: var(--gris-texto);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Filtro de Vacantes */
+        .job-filter {
+            background: var(--blanco);
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            margin-bottom: 3rem;
+            border: 1px solid #E5E7EB;
+        }
+
+        .filter-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr auto;
+            gap: 1rem;
+            align-items: end;
+        }
+
+        .filter-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--azul-global);
+        }
+
+        .filter-group select,
+        .filter-group input {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #D1D5DB;
+            border-radius: var(--radius-sm);
+            font-family: 'Asap', sans-serif;
+        }
+
+        .filter-btn {
+            padding: 0.75rem 2rem;
+            background: var(--azul-global);
+            color: var(--blanco);
+            border: none;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            background: #00468F;
+        }
+
+        /* Culture Grid */
+        .culture-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .culture-item {
+            background: var(--blanco);
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid #E5E7EB;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .culture-item.animate {
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .culture-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 50, 125, 0.12);
+            border-color: var(--azul-global);
+        }
+
+        .culture-icon {
+            width: 72px;
+            height: 72px;
+            background: var(--azul-global);
+            border-radius: var(--radius-sm);
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .culture-icon .material-symbols-outlined {
+            font-size: 36px;
+            color: var(--blanco);
+        }
+
+        .culture-item h3 {
+            font-size: 1.125rem;
+            color: var(--azul-global);
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+        }
+
+        .culture-item p {
+            font-size: 0.95rem;
+            color: var(--gris-texto);
+            line-height: 1.6;
+        }
+
+        /* Opportunities Box */
+        .opportunities-box {
+            background: var(--gris-claro);
+            border-radius: var(--radius-lg);
+            padding: 4rem 3rem;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+            border: 2px solid #E5E7EB;
+        }
+
+        .opportunities-box h2 {
+            font-size: 2rem;
+            color: var(--azul-global);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .opportunities-box p {
+            font-size: 1.125rem;
+            color: var(--gris-texto);
+            margin-bottom: 2.5rem;
+            line-height: 1.7;
+        }
+
+        .opportunities-box em {
+            font-style: italic;
+            color: var(--azul-global);
+            font-weight: 600;
+        }
+
+        /* Vacantes Destacadas */
+        .jobs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .job-card {
+            background: var(--blanco);
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            border: 1px solid #E5E7EB;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .job-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 50, 125, 0.12);
+            border-color: var(--azul-global);
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1rem;
+        }
+
+        .job-badge {
+            background: var(--verde-acento);
+            color: var(--blanco);
+            padding: 0.25rem 0.75rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .job-card h3 {
+            font-size: 1.25rem;
+            color: var(--azul-global);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .job-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: var(--gris-texto);
+        }
+
+        .job-meta-item {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .job-description {
+            color: var(--gris-texto);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .job-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .job-apply-btn {
+            padding: 0.625rem 1.5rem;
+            background: var(--azul-global);
+            color: var(--blanco);
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .job-apply-btn:hover {
+            background: #00468F;
+        }
+
+        /* Process Timeline */
+        .process-timeline {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 1.5rem;
+            margin-top: 3rem;
+            position: relative;
+        }
+
+        .process-timeline::before {
+            content: '';
+            position: absolute;
+            top: 35px;
+            left: 8%;
+            right: 8%;
+            height: 2px;
+            background: #E5E7EB;
+            z-index: 0;
+        }
+
+        .process-step {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .process-number {
+            width: 70px;
+            height: 70px;
+            background: var(--blanco);
+            border: 3px solid var(--azul-global);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--azul-global);
+            transition: all 0.3s ease;
+        }
+
+        .process-step:hover .process-number {
+            background: var(--azul-global);
+            color: var(--blanco);
+            transform: scale(1.1);
+        }
+
+        .process-step h4 {
+            font-size: 0.95rem;
+            color: var(--azul-global);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .process-step p {
+            font-size: 0.85rem;
+            color: var(--gris-texto);
+        }
+
+        /* Benefits Grid */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .benefit-item {
+            background: var(--blanco);
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            text-align: center;
+            border: 1px solid #E5E7EB;
+            transition: all 0.3s ease;
+        }
+
+        .benefit-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 50, 125, 0.12);
+        }
+
+        .benefit-icon {
+            width: 64px;
+            height: 64px;
+            background: var(--azul-global);
+            border-radius: var(--radius-sm);
+            margin: 0 auto 1.25rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .benefit-icon .material-symbols-outlined {
+            font-size: 32px;
+            color: var(--blanco);
+        }
+
+        .benefit-item h4 {
+            font-size: 1rem;
+            color: var(--azul-global);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .benefit-item p {
+            font-size: 0.9rem;
+            color: var(--gris-texto);
+        }
+
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .testimonial-card {
+            background: var(--blanco);
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid #E5E7EB;
+            position: relative;
+        }
+
+        .testimonial-quote {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            width: 50px;
+            height: 50px;
+            background: var(--gris-claro);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .testimonial-quote .material-symbols-outlined {
+            font-size: 24px;
+            color: var(--azul-global);
+        }
+
+        .testimonial-text {
+            font-size: 1.05rem;
+            color: #333;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .testimonial-avatar {
+            width: 56px;
+            height: 56px;
+            background: var(--azul-global);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .testimonial-avatar .material-symbols-outlined {
+            font-size: 28px;
+            color: var(--blanco);
+        }
+
+        .testimonial-info h5 {
+            font-size: 1rem;
+            color: var(--azul-global);
+            margin-bottom: 0.25rem;
+            font-weight: 700;
+        }
+
+        .testimonial-info p {
+            font-size: 0.9rem;
+            color: var(--gris-texto);
+        }
+
+        /* Video Testimonial */
+        .video-testimonial {
+            background: var(--blanco);
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid #E5E7EB;
+            margin-top: 2rem;
+        }
+
+        .video-container {
+            position: relative;
+            max-width: 700px; /* Limitar el ancho máximo */
+            margin: 0 auto; /* Centrar el video */
+            padding-bottom: 39.375%; /* 16:9 aspect ratio sobre el max-width de 700px = 393.75px de altura */
+            background: linear-gradient(135deg, #E8EFFA 0%, var(--gris-claro) 100%);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+        }
+
+        .video-placeholder {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        .video-play-btn {
+            width: 70px;
+            height: 70px;
+            background: var(--azul-global);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0, 50, 125, 0.3);
+            padding-left: 4px; /* Offset visual del play icon */
+        }
+
+        .video-play-btn:hover {
+            transform: scale(1.1);
+            background: #00468F;
+            box-shadow: 0 12px 28px rgba(0, 50, 125, 0.4);
+        }
+
+        .video-play-btn .material-symbols-outlined {
+            font-size: 42px;
+            color: var(--blanco);
+        }
+
+        .video-title {
+            color: var(--azul-global);
+            font-size: 1rem;
+            font-weight: 600;
+            text-align: center;
+            max-width: 80%;
+        }
+
+        .video-duration {
+            position: absolute;
+            bottom: 1rem;
+            right: 1rem;
+            background: rgba(0, 0, 0, 0.7);
+            color: var(--blanco);
+            padding: 0.375rem 0.75rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        /* Responsive para video */
+        @media (max-width: 768px) {
+            .video-container {
+                max-width: 100%;
+                padding-bottom: 56.25%; /* En móvil usar el ancho completo con 16:9 */
+            }
+        }
+
+        /* Diversity Box */
+        .diversity-box {
+            background: var(--gris-claro);
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            border-left: 4px solid var(--verde-acento);
+            margin: 3rem 0;
+        }
+
+        .diversity-box h3 {
+            color: var(--azul-global);
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .diversity-box p {
+            color: var(--gris-texto);
+            line-height: 1.7;
+        }
+
+        /* FAQ Accordion */
+        .faq-section {
+            margin-top: 3rem;
+        }
+
+        .faq-item {
+            background: var(--blanco);
+            border: 1px solid #E5E7EB;
+            border-radius: var(--radius-sm);
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--azul-global);
+            transition: all 0.2s ease;
+        }
+
+        .faq-question:hover {
+            background: var(--gris-claro);
+        }
+
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer-content {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--gris-texto);
+            line-height: 1.7;
+        }
+
+        /* Form Section */
+        .form-section {
+            background: var(--gris-claro);
+            padding: 5rem 0;
+        }
+
+        .form-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--blanco);
+            padding: 3rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid #E5E7EB;
+        }
+
+        /* Progress Bar */
+        .form-progress {
+            margin-bottom: 2rem;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: var(--gris-claro);
+            border-radius: 50px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--azul-global), var(--verde-acento));
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+
+        .progress-text {
+            text-align: center;
+            margin-top: 0.5rem;
+            font-size: 0.875rem;
+            color: var(--gris-texto);
+        }
+
+        .form-group {
+            margin-bottom: 1.75rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #333;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .required {
+            color: var(--rojo-global);
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="url"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            border: 1px solid #D1D5DB;
+            border-radius: var(--radius-sm);
+            font-size: 0.95rem;
+            font-family: 'Asap', sans-serif;
+            transition: all 0.2s ease;
+            background: var(--blanco);
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--azul-global);
+            box-shadow: 0 0 0 3px rgba(0, 50, 125, 0.1);
+        }
+
+        /* Validación en tiempo real */
+        input.valid,
+        select.valid,
+        textarea.valid {
+            border-color: var(--verde-acento);
+        }
+
+        input.invalid,
+        select.invalid,
+        textarea.invalid {
+            border-color: var(--rojo-global);
+        }
+
+        .field-error {
+            color: var(--rojo-global);
+            font-size: 0.8rem;
+            margin-top: 0.25rem;
+            display: none;
+        }
+
+        .field-error.show {
+            display: block;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .char-counter {
+            text-align: right;
+            font-size: 0.8rem;
+            color: var(--gris-texto);
+            margin-top: 0.25rem;
+        }
+
+        .file-upload {
+            position: relative;
+        }
+
+        input[type="file"] {
+            display: none;
+        }
+
+        .file-upload-label {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: 1.25rem;
+            background: var(--gris-claro);
+            border: 2px dashed var(--azul-global);
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            color: var(--azul-global);
+            font-weight: 600;
+        }
+
+        .file-upload-label:hover {
+            background: #E8EFFA;
+        }
+
+        .file-upload-label.drag-over {
+            background: #E8EFFA;
+            border-color: var(--verde-acento);
+        }
+
+        .file-name {
+            margin-top: 0.5rem;
+            font-size: 0.875rem;
+            color: var(--gris-texto);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .file-remove {
+            color: var(--rojo-global);
+            cursor: pointer;
+            text-decoration: underline;
+        }
+
+        .help-text {
+            font-size: 0.8rem;
+            color: var(--gris-texto);
+            margin-top: 0.5rem;
+        }
+
+        .checkbox-group,
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.875rem;
+        }
+
+        .checkbox-item,
+        .radio-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+        }
+
+        .checkbox-item input[type="checkbox"],
+        .radio-item input[type="radio"] {
+            margin-top: 0.15rem;
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+            accent-color: var(--azul-global);
+        }
+
+        .checkbox-item label,
+        .radio-item label {
+            margin: 0;
+            font-weight: 400;
+            cursor: pointer;
+        }
+
+        .radio-group {
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+        }
+
+        .form-divider {
+            font-size: 1.25rem;
+            color: var(--azul-global);
+            margin: 2.5rem 0 1.5rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid #E5E7EB;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .form-divider .material-symbols-outlined {
+            font-size: 28px;
+        }
+
+        .form-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .submit-btn {
+            flex: 1;
+            padding: 1.25rem;
+            background: var(--azul-global);
+            color: var(--blanco);
+            border: none;
+            border-radius: var(--radius-sm);
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+        }
+
+        .submit-btn:hover:not(:disabled) {
+            background: #00468F;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 50, 125, 0.25);
+        }
+
+        .submit-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .save-draft-btn {
+            padding: 1.25rem 2rem;
+            background: var(--blanco);
+            color: var(--azul-global);
+            border: 2px solid var(--azul-global);
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .save-draft-btn:hover {
+            background: var(--gris-claro);
+        }
+
+        .success-message {
+            display: none;
+            background: var(--verde-acento);
+            color: var(--blanco);
+            padding: 1.5rem;
+            border-radius: var(--radius-sm);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        .success-message h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        /* Newsletter/Alertas */
+        .job-alerts {
+            background: var(--azul-global);
+            color: var(--blanco);
+            padding: 4rem 0;
+        }
+
+        .job-alerts-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .job-alerts h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .job-alerts p {
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .alert-form {
+            display: flex;
+            gap: 1rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .alert-form input {
+            flex: 1;
+            padding: 1rem;
+            border: none;
+            border-radius: var(--radius-sm);
+        }
+
+        .alert-form button {
+            padding: 1rem 2rem;
+            background: var(--verde-acento);
+            color: var(--blanco);
+            border: none;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .alert-form button:hover {
+            background: #00B959;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--azul-global);
+            color: var(--blanco);
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .footer p {
+            opacity: 0.9;
+        }
+
+        .footer-info {
+            font-size: 0.85rem;
+            opacity: 0.7;
+            margin-top: 0.5rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+
+        .footer-links a {
+            color: var(--blanco);
+            text-decoration: none;
+            opacity: 0.8;
+            transition: opacity 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+        }
+
+        /* Scroll to Top */
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--azul-global);
+            color: var(--blanco);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 999;
+            box-shadow: 0 4px 12px rgba(0, 50, 125, 0.3);
+        }
+
+        .scroll-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            background: #00468F;
+            transform: translateY(-5px);
+        }
+
+        /* Loading Spinner */
+        .loading-spinner {
+            display: none;
+            width: 40px;
+            height: 40px;
+            border: 4px solid var(--gris-claro);
+            border-top-color: var(--azul-global);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .culture-grid,
+            .benefits-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .process-timeline {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .process-timeline::before {
+                display: none;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .filter-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .filter-btn {
+                grid-column: 1 / -1;
+            }
+
+            .jobs-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .culture-grid,
+            .benefits-grid,
+            .testimonials-grid,
+            .process-timeline,
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-container {
+                padding: 2rem 1.5rem;
+            }
+
+            .radio-group {
+                flex-direction: column;
+            }
+
+            .opportunities-box {
+                padding: 3rem 2rem;
+            }
+
+            .header-actions {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .nav-sections-content {
+                gap: 1rem;
+            }
+
+            .filter-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-actions {
+                flex-direction: column;
+            }
+
+            .alert-form {
+                flex-direction: column;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-top">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="imagenes/Logo-GS-20253.svg" alt="Global Seguros de Vida - Logo">
+                </div>
+                <div class="header-actions">
+                    <a href="#" class="header-link">
+                        <span class="material-symbols-outlined">search</span>
+                        Buscar vacantes
+                    </a>
+                    <a href="#formulario" class="header-btn">
+                        Aplicar ahora
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <nav class="nav-sections">
+            <div class="nav-sections-content">
+                <a href="#cultura" class="nav-link">Cultura</a>
+                <a href="#vacantes" class="nav-link">Vacantes</a>
+                <a href="#proceso" class="nav-link">Proceso</a>
+                <a href="#beneficios" class="nav-link">Beneficios</a>
+                <a href="#testimonios" class="nav-link">Testimonios</a>
+                <a href="#formulario" class="nav-link">Aplicar</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <div class="breadcrumbs-content">
+            <a href="/">Inicio</a>
+            <span class="material-symbols-outlined" style="font-size: 16px;">chevron_right</span>
+            <span>Trabaje con Nosotros</span>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Construye tu Futuro con Nosotros</h1>
+            <p>Más allá de lo que hacemos, importa cómo lo hacemos. Únete a un equipo donde tu talento marca la diferencia.</p>
+            <a href="#formulario" class="hero-cta">
+                Explora las oportunidades
+                <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="quick-stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Colaboradores</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">15</div>
+                <div class="stat-label">Vacantes Activas</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">95%</div>
+                <div class="stat-label">Satisfacción Laboral</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">12</div>
+                <div class="stat-label">Ciudades</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture Section -->
+    <section class="section" id="cultura">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestra cultura nos define</h2>
+                <p class="section-subtitle">Creemos en la confianza, en el diálogo directo, en los equipos diversos y en los espacios donde se aprende todos los días</p>
+            </div>
+
+            <div class="culture-grid">
+                <div class="culture-item">
+                    <div class="culture-icon">
+                        <span class="material-symbols-outlined">handshake</span>
+                    </div>
+                    <h3>Confianza</h3>
+                    <p>Creemos en la autonomía y responsabilidad</p>
+                </div>
+
+                <div class="culture-item">
+                    <div class="culture-icon">
+                        <span class="material-symbols-outlined">forum</span>
+                    </div>
+                    <h3>Diálogo directo</h3>
+                    <p>Comunicación abierta y honesta</p>
+                </div>
+
+                <div class="culture-item">
+                    <div class="culture-icon">
+                        <span class="material-symbols-outlined">diversity_3</span>
+                    </div>
+                    <h3>Equipos diversos</h3>
+                    <p>La diversidad nos enriquece</p>
+                </div>
+
+                <div class="culture-item">
+                    <div class="culture-icon">
+                        <span class="material-symbols-outlined">school</span>
+                    </div>
+                    <h3>Espacios donde se aprende todos los días</h3>
+                    <p>Crecimiento continuo cada día</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vacantes Section -->
+    <section class="section section-alt" id="vacantes">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestras Oportunidades</h2>
+                <p class="section-subtitle">Aquí los retos se convierten en oportunidades</p>
+            </div>
+
+            <!-- Filtro de Vacantes -->
+            <div class="job-filter">
+                <div class="filter-grid">
+                    <div class="filter-group">
+                        <label>Área</label>
+                        <select id="filterArea">
+                            <option value="">Todas las áreas</option>
+                            <option value="tecnologia">Tecnología</option>
+                            <option value="comercial">Comercial</option>
+                            <option value="operaciones">Operaciones</option>
+                            <option value="ux">UX/UI</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Modalidad</label>
+                        <select id="filterMode">
+                            <option value="">Todas</option>
+                            <option value="remoto">Remoto</option>
+                            <option value="hibrido">Híbrido</option>
+                            <option value="presencial">Presencial</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Ciudad</label>
+                        <select id="filterCity">
+                            <option value="">Todas</option>
+                            <option value="bogota">Bogotá</option>
+                            <option value="medellin">Medellín</option>
+                            <option value="cali">Cali</option>
+                        </select>
+                    </div>
+                    <button class="filter-btn" onclick="filterJobs()">Buscar</button>
+                </div>
+            </div>
+
+            <!-- Vacantes Destacadas -->
+            <div class="jobs-grid" id="jobsGrid">
+                <div class="job-card" data-area="ux" data-mode="hibrido" data-city="bogota">
+                    <div class="job-header">
+                        <div>
+                            <h3>Senior UX/UI Designer</h3>
+                        </div>
+                        <span class="job-badge">Nueva</span>
+                    </div>
+                    <div class="job-meta">
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">location_on</span>
+                            Bogotá
+                        </span>
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">work</span>
+                            Híbrido
+                        </span>
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">schedule</span>
+                            Tiempo completo
+                        </span>
+                    </div>
+                    <p class="job-description">
+                        Buscamos un diseñador UX/UI senior para liderar proyectos de transformación digital y mejorar la experiencia de nuestros clientes.
+                    </p>
+                    <div class="job-footer">
+                        <a href="#formulario" class="job-apply-btn">Aplicar</a>
+                    </div>
+                </div>
+
+                <div class="job-card" data-area="tecnologia" data-mode="remoto" data-city="bogota">
+                    <div class="job-header">
+                        <div>
+                            <h3>Desarrollador Full Stack</h3>
+                        </div>
+                        <span class="job-badge">Nueva</span>
+                    </div>
+                    <div class="job-meta">
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">location_on</span>
+                            Remoto
+                        </span>
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">work</span>
+                            Remoto
+                        </span>
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">schedule</span>
+                            Tiempo completo
+                        </span>
+                    </div>
+                    <p class="job-description">
+                        Desarrollador con experiencia en React y Node.js para construir soluciones innovadoras para el sector asegurador.
+                    </p>
+                    <div class="job-footer">
+                        <a href="#formulario" class="job-apply-btn">Aplicar</a>
+                    </div>
+                </div>
+
+                <div class="job-card" data-area="comercial" data-mode="hibrido" data-city="medellin">
+                    <div class="job-header">
+                        <div>
+                            <h3>Asesor Comercial Senior</h3>
+                        </div>
+                    </div>
+                    <div class="job-meta">
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">location_on</span>
+                            Medellín
+                        </span>
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">work</span>
+                            Híbrido
+                        </span>
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">schedule</span>
+                            Tiempo completo
+                        </span>
+                    </div>
+                    <p class="job-description">
+                        Profesional con experiencia en ventas del sector seguros para expandir nuestra presencia en Antioquia.
+                    </p>
+                    <div class="job-footer">
+                        <a href="#formulario" class="job-apply-btn">Aplicar</a>
+                    </div>
+                </div>
+
+                <div class="job-card" data-area="operaciones" data-mode="presencial" data-city="cali">
+                    <div class="job-header">
+                        <div>
+                            <h3>Analista de Operaciones</h3>
+                        </div>
+                    </div>
+                    <div class="job-meta">
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">location_on</span>
+                            Cali
+                        </span>
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">work</span>
+                            Presencial
+                        </span>
+                        <span class="job-meta-item">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">schedule</span>
+                            Tiempo completo
+                        </span>
+                    </div>
+                    <p class="job-description">
+                        Analista para optimizar procesos operativos y garantizar la excelencia en el servicio.
+                    </p>
+                    <div class="job-footer">
+                        <a href="#formulario" class="job-apply-btn">Aplicar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#formulario" class="hero-cta">
+                    Ver Todas las Vacantes
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section" id="proceso">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Así vivimos nuestro proceso de selección</h2>
+                <p class="section-subtitle">Un proceso claro, humano y sin letras pequeñas</p>
+            </div>
+
+            <p style="text-align: center; font-size: 1rem; color: var(--gris-texto); max-width: 750px; margin: 0 auto 3rem;">
+                Queremos que vivas una experiencia donde te sientas respetado, informado y valorado. Nuestro compromiso: trato digno, retroalimentación y transparencia en cada etapa.
+            </p>
+
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="process-number">1</div>
+                    <h4>Postulación</h4>
+                    <p>Envía tu CV</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">2</div>
+                    <h4>Filtro hoja de vida</h4>
+                    <p>10 días máximo</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">3</div>
+                    <h4>Entrevista por competencias</h4>
+                    <p>Conocernos</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">4</div>
+                    <h4>Pruebas específicas</h4>
+                    <p>Si aplica</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">5</div>
+                    <h4>Reunión con líder</h4>
+                    <p>Decisión final</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">6</div>
+                    <h4>Oferta y bienvenida</h4>
+                    <p>¡Bienvenido!</p>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section">
+                <h3 style="text-align: center; font-size: 1.75rem; color: var(--azul-global); margin-bottom: 2rem; font-weight: 700;">
+                    Preguntas Frecuentes
+                </h3>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>¿Cuánto tiempo tarda el proceso de selección?</span>
+                        <span class="material-symbols-outlined faq-icon">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            El proceso completo suele tardar entre 2 y 4 semanas, dependiendo de la complejidad del cargo. Nos comprometemos a darte retroalimentación en cada etapa.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>¿Puedo aplicar a varias vacantes?</span>
+                        <span class="material-symbols-outlined faq-icon">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Sí, puedes aplicar a múltiples vacantes que se ajusten a tu perfil. Te recomendamos personalizar tu carta de motivación para cada posición.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>¿Qué beneficios ofrece Global Seguros?</span>
+                        <span class="material-symbols-outlined faq-icon">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Ofrecemos horarios flexibles, trabajo híbrido, formación constante, auxilios educativos, seguro de vida, descuentos en productos y un ambiente de trabajo colaborativo.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>¿Contratan personas sin experiencia?</span>
+                        <span class="material-symbols-outlined faq-icon">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Sí, tenemos vacantes para personas sin experiencia en algunas áreas. Busca las posiciones marcadas como "Junior" o "Trainee" en nuestro buscador de vacantes.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="diversity-box">
+                <h3>Diversidad que impulsa resultados</h3>
+                <p>
+                    En Global Seguros de Vida S.A., la diversidad no es solo un valor, es nuestra fortaleza. Creamos un ambiente inclusivo donde cada persona puede ser auténtica y desarrollar su máximo potencial.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section section-alt" id="beneficios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Más que beneficios, razones para quedarte</h2>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <span class="material-symbols-outlined">laptop_mac</span>
+                    </div>
+                    <h4>Horarios flexibles y trabajo híbrido</h4>
+                    <p>Se adapta a tu vida</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <span class="material-symbols-outlined">school</span>
+                    </div>
+                    <h4>Formación constante</h4>
+                    <p>Auxilios educativos</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <span class="material-symbols-outlined">celebration</span>
+                    </div>
+                    <h4>Celebramos</h4>
+                    <p>Cumpleaños, logros y aprendizajes</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <span class="material-symbols-outlined">workspace_premium</span>
+                    </div>
+                    <h4>Reconocimiento</h4>
+                    <p>Descuentos en productos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Voces que inspiran</h2>
+                <p class="section-subtitle">Lo que dicen quienes ya hacen parte</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">
+                        <span class="material-symbols-outlined">format_quote</span>
+                    </div>
+                    <p class="testimonial-text">"Aquí me escuchan, aquí crezco. Desde mi primer día sentí que mis ideas importaban sin importar mi posición."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <span class="material-symbols-outlined">person</span>
+                        </div>
+                        <div class="testimonial-info">
+                            <h5>Laura C.</h5>
+                            <p>Analista de Datos Mecatrónicos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">
+                        <span class="material-symbols-outlined">format_quote</span>
+                    </div>
+                    <p class="testimonial-text">"Sentí que confiaban en mí desde el primer día. El aprendizaje no se detiene y cada reto es una oportunidad."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <span class="material-symbols-outlined">person</span>
+                        </div>
+                        <div class="testimonial-info">
+                            <h5>Juan P.</h5>
+                            <p>Gerente de Proyectos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Testimonial Placeholder -->
+            <div class="video-testimonial">
+                <h3 style="text-align: center; font-size: 1.5rem; color: var(--azul-global); margin-bottom: 1.5rem; font-weight: 700;">
+                    Conoce más historias de éxito
+                </h3>
+                <div class="video-container">
+                    <div class="video-placeholder">
+                        <div class="video-play-btn" onclick="playVideo()">
+                            <span class="material-symbols-outlined">play_arrow</span>
+                        </div>
+                        <p class="video-title">Video: Un día en Global Seguros</p>
+                        <span class="video-duration">3:45</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Alerts -->
+    <section class="job-alerts">
+        <div class="container">
+            <div class="job-alerts-content">
+                <h2>Recibe alertas de nuevas vacantes</h2>
+                <p>Suscríbete y te notificaremos cuando haya oportunidades que coincidan con tu perfil</p>
+                <form class="alert-form" onsubmit="subscribeAlerts(event)">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit">Suscribirse</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="form-section" id="formulario">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">El talento no espera la vacante perfecta</h2>
+                <p class="section-subtitle">Déjanos conocerte y hagamos match cuando llegue el momento</p>
+            </div>
+
+            <div class="form-container">
+                <div class="success-message" id="successMessage">
+                    <h3>¡Aplicación Enviada con Éxito!</h3>
+                    <p>Gracias por tu interés. Revisaremos tu perfil pronto.</p>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="form-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-text">
+                        <span id="progressText">Completa el formulario: 0%</span>
+                    </div>
+                </div>
+
+                <form id="recruitmentForm">
+                    <div class="form-divider">
+                        <span class="material-symbols-outlined">person</span>
+                        Información Personal
+                    </div>
+
+                    <div class="form-group">
+                        <label>Nombre Completo <span class="required">*</span></label>
+                        <input type="text" name="fullName" required placeholder="Tu nombre completo" onblur="validateField(this)">
+                        <div class="field-error">Por favor ingresa tu nombre completo</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Correo Electrónico <span class="required">*</span></label>
+                        <input type="email" name="email" required placeholder="tu.email@ejemplo.com" onblur="validateField(this)">
+                        <div class="field-error">Por favor ingresa un correo válido</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Teléfono <span class="required">*</span></label>
+                        <input type="tel" name="phone" required placeholder="+57 300 123 4567" onblur="validateField(this)">
+                        <div class="field-error">Por favor ingresa un teléfono válido</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Ciudad de Residencia <span class="required">*</span></label>
+                        <input type="text" name="city" required placeholder="Bogotá, Medellín, Cali..." onblur="validateField(this)">
+                    </div>
+
+                    <div class="form-divider">
+                        <span class="material-symbols-outlined">work</span>
+                        Experiencia Profesional
+                    </div>
+
+                    <div class="form-group">
+                        <label>Cargo Actual o Último Cargo <span class="required">*</span></label>
+                        <input type="text" name="position" required placeholder="Ej: Analista de Datos" onblur="validateField(this)">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Hoja de Vida (CV) <span class="required">*</span></label>
+                        <div class="file-upload">
+                            <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required onchange="handleFileUpload(this)">
+                            <label for="cv" class="file-upload-label" id="cvLabel">
+                                <span class="material-symbols-outlined">upload_file</span>
+                                Seleccionar archivo (PDF, DOC, DOCX)
+                            </label>
+                            <div class="file-name" id="cvFileName"></div>
+                        </div>
+                        <p class="help-text">Tamaño máximo: 5MB</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Perfil de LinkedIn</label>
+                        <input type="url" name="linkedin" placeholder="https://linkedin.com/in/tu-perfil">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Portafolio / Website (Opcional)</label>
+                        <input type="url" name="portfolio" placeholder="https://tu-portafolio.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Años de Experiencia <span class="required">*</span></label>
+                        <select name="experience" required onchange="validateField(this)">
+                            <option value="">Selecciona una opción</option>
+                            <option value="0-1">Menos de 1 año</option>
+                            <option value="1-3">1 - 3 años</option>
+                            <option value="3-5">3 - 5 años</option>
+                            <option value="5-10">5 - 10 años</option>
+                            <option value="10+">Más de 10 años</option>
+                        </select>
+                    </div>
+
+                    <div class="form-divider">
+                        <span class="material-symbols-outlined">target</span>
+                        Área de Interés
+                    </div>
+
+                    <div class="form-group">
+                        <label>¿A qué vacante te postulas? <span class="required">*</span></label>
+                        <select name="vacancy" required onchange="validateField(this)">
+                            <option value="">Selecciona una vacante</option>
+                            <option value="tecnologia">Tecnología e Innovación</option>
+                            <option value="experiencia-cliente">Experiencia del Cliente</option>
+                            <option value="comercial">Área Comercial y Ventas</option>
+                            <option value="operaciones">Operaciones y Procesos</option>
+                            <option value="analisis-datos">Análisis de Datos</option>
+                            <option value="rrhh">Talento Humano</option>
+                            <option value="finanzas">Finanzas y Actuaría</option>
+                            <option value="marketing">Marketing y Comunicaciones</option>
+                            <option value="diseno-ux">Diseño y UX/UI</option>
+                            <option value="legal">Legal y Cumplimiento</option>
+                            <option value="otra">Otra posición</option>
+                            <option value="ninguna">No hay vacante específica</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Modalidad de Trabajo Preferida <span class="required">*</span></label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="remoto" name="workMode" value="remoto" required>
+                                <label for="remoto">Remoto</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="hibrido" name="workMode" value="hibrido">
+                                <label for="hibrido">Híbrido</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="presencial" name="workMode" value="presencial">
+                                <label for="presencial">Presencial</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="flexible" name="workMode" value="flexible">
+                                <label for="flexible">Flexible</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Fecha de Disponibilidad <span class="required">*</span></label>
+                        <input type="date" name="availability" required onchange="validateField(this)">
+                    </div>
+
+                    <div class="form-divider">
+                        <span class="material-symbols-outlined">favorite</span>
+                        Motivación y Cultura
+                    </div>
+
+                    <div class="form-group">
+                        <label>¿Por qué quieres trabajar con nosotros? <span class="required">*</span></label>
+                        <textarea name="motivation" required placeholder="Cuéntanos qué te motiva a ser parte de nuestro equipo..." oninput="updateCharCount(this)" onblur="validateField(this)"></textarea>
+                        <div class="char-counter"><span id="motivationCount">0</span> / 100 caracteres mínimo</div>
+                        <div class="field-error">Por favor escribe al menos 100 caracteres</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>¿Cuáles de nuestros valores resuenan más contigo? <span class="required">*</span></label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="confianza" name="values" value="confianza">
+                                <label for="confianza"><strong>Confianza</strong> - Autonomía y responsabilidad</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="dialogo" name="values" value="dialogo">
+                                <label for="dialogo"><strong>Diálogo Directo</strong> - Comunicación abierta</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="diversidad" name="values" value="diversidad">
+                                <label for="diversidad"><strong>Equipos Diversos</strong> - La diversidad enriquece</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="aprendizaje" name="values" value="aprendizaje">
+                                <label for="aprendizaje"><strong>Aprendizaje Continuo</strong> - Crecimiento constante</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="equilibrio" name="values" value="equilibrio">
+                                <label for="equilibrio"><strong>Equilibrio Vida-Trabajo</strong> - Bienestar integral</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="innovacion" name="values" value="innovacion">
+                                <label for="innovacion"><strong>Innovación</strong> - Ideas que transforman</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>¿Cómo te enteraste de esta oportunidad?</label>
+                        <select name="source">
+                            <option value="">Selecciona una opción</option>
+                            <option value="linkedin">LinkedIn</option>
+                            <option value="elempleo">ElEmpleo.com</option>
+                            <option value="computrabajo">Computrabajo</option>
+                            <option value="referido">Referido por un empleado</option>
+                            <option value="web">Sitio web de Global Seguros</option>
+                            <option value="redes">Redes sociales</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-divider">
+                        <span class="material-symbols-outlined">verified_user</span>
+                        Consentimiento y Protección de Datos
+                    </div>
+
+                    <div class="form-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <label for="consent">
+                                Acepto el tratamiento de mis datos personales de acuerdo con la política de privacidad de Global Seguros de Vida S.A. Entiendo que mis datos serán utilizados únicamente para el proceso de selección (Ley 1581 de 2012). <span class="required">*</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="future" name="future">
+                            <label for="future">
+                                Me gustaría ser considerado/a para futuras oportunidades laborales.
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="save-draft-btn" onclick="saveDraft()">
+                            Guardar Borrador
+                        </button>
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            <span>Enviar mi Aplicación</span>
+                            <span class="material-symbols-outlined">send</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Global Seguros de Vida S.A. - Todos los derechos reservados</p>
+            <p class="footer-info">Vigilado Superintendencia Financiera de Colombia</p>
+            <div class="footer-links">
+                <a href="#">Política de Privacidad</a>
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Protección de Datos</a>
+                <a href="#">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-top" id="scrollTop" onclick="scrollToTop()">
+        <span class="material-symbols-outlined">arrow_upward</span>
+    </div>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            const scrollTop = document.getElementById('scrollTop');
+            
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+                scrollTop.classList.add('show');
+            } else {
+                header.classList.remove('scrolled');
+                scrollTop.classList.remove('show');
+            }
+
+            // Active nav link
+            updateActiveNavLink();
+        });
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Update active nav link
+        function updateActiveNavLink() {
+            const sections = document.querySelectorAll('.section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Animate on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.culture-item').forEach(el => observer.observe(el));
+
+        // File upload handling
+        function handleFileUpload(input) {
+            const file = input.files[0];
+            if (file) {
+                const fileName = file.name;
+                const fileSize = file.size / 1024 / 1024; // MB
+                
+                if (fileSize > 5) {
+                    alert('El archivo es demasiado grande. Máximo 5MB.');
+                    input.value = '';
+                    return;
+                }
+                
+                document.getElementById('cvFileName').innerHTML = `
+                    <span class="material-symbols-outlined" style="font-size: 16px;">check_circle</span>
+                    ${fileName}
+                    <span class="file-remove" onclick="removeFile()">Quitar</span>
+                `;
+                validateField(input);
+            }
+            updateProgress();
+        }
+
+        function removeFile() {
+            document.getElementById('cv').value = '';
+            document.getElementById('cvFileName').innerHTML = '';
+            updateProgress();
+        }
+
+        // Drag and drop for file upload
+        const fileLabel = document.getElementById('cvLabel');
+        fileLabel.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            fileLabel.classList.add('drag-over');
+        });
+
+        fileLabel.addEventListener('dragleave', () => {
+            fileLabel.classList.remove('drag-over');
+        });
+
+        fileLabel.addEventListener('drop', (e) => {
+            e.preventDefault();
+            fileLabel.classList.remove('drag-over');
+            const files = e.dataTransfer.files;
+            if (files.length) {
+                document.getElementById('cv').files = files;
+                handleFileUpload(document.getElementById('cv'));
+            }
+        });
+
+        // Form validation
+        function validateField(field) {
+            const errorDiv = field.parentElement.querySelector('.field-error');
+            let isValid = true;
+
+            if (field.required && !field.value) {
+                isValid = false;
+            }
+
+            if (field.type === 'email' && field.value) {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                isValid = emailRegex.test(field.value);
+            }
+
+            if (field.name === 'motivation' && field.value.length < 100) {
+                isValid = false;
+            }
+
+            if (isValid) {
+                field.classList.remove('invalid');
+                field.classList.add('valid');
+                if (errorDiv) errorDiv.classList.remove('show');
+            } else {
+                field.classList.remove('valid');
+                field.classList.add('invalid');
+                if (errorDiv) errorDiv.classList.add('show');
+            }
+
+            updateProgress();
+            return isValid;
+        }
+
+        // Character counter
+        function updateCharCount(textarea) {
+            const count = textarea.value.length;
+            document.getElementById('motivationCount').textContent = count;
+            updateProgress();
+        }
+
+        // Progress bar
+        function updateProgress() {
+            const form = document.getElementById('recruitmentForm');
+            const requiredFields = form.querySelectorAll('[required]');
+            let completed = 0;
+
+            requiredFields.forEach(field => {
+                if (field.type === 'checkbox' || field.type === 'radio') {
+                    const group = form.querySelectorAll(`[name="${field.name}"]`);
+                    if (Array.from(group).some(el => el.checked)) {
+                        completed++;
+                    }
+                } else if (field.value) {
+                    completed++;
+                }
+            });
+
+            const progress = (completed / requiredFields.length) * 100;
+            document.getElementById('progressFill').style.width = progress + '%';
+            document.getElementById('progressText').textContent = `Completa el formulario: ${Math.round(progress)}%`;
+        }
+
+        // Save draft
+        function saveDraft() {
+            const formData = new FormData(document.getElementById('recruitmentForm'));
+            const data = Object.fromEntries(formData);
+            localStorage.setItem('jobApplicationDraft', JSON.stringify(data));
+            alert('Borrador guardado exitosamente');
+        }
+
+        // Load draft on page load
+        window.addEventListener('load', function() {
+            const draft = localStorage.getItem('jobApplicationDraft');
+            if (draft) {
+                const data = JSON.parse(draft);
+                const form = document.getElementById('recruitmentForm');
+                Object.keys(data).forEach(key => {
+                    const field = form.querySelector(`[name="${key}"]`);
+                    if (field && field.type !== 'file') {
+                        field.value = data[key];
+                    }
+                });
+                updateProgress();
+            }
+        });
+
+        // Form submission
+        document.getElementById('recruitmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validate all fields
+            let isValid = true;
+            const requiredFields = this.querySelectorAll('[required]');
+            requiredFields.forEach(field => {
+                if (!validateField(field)) {
+                    isValid = false;
+                }
+            });
+
+            // Validate checkboxes for values
+            const checkboxes = document.querySelectorAll('input[name="values"]:checked');
+            if (checkboxes.length === 0) {
+                alert('Por favor selecciona al menos un valor que resuene contigo.');
+                isValid = false;
+            }
+
+            // Validate motivation length
+            const motivation = document.querySelector('textarea[name="motivation"]').value;
+            if (motivation.length < 100) {
+                alert('Por favor escribe al menos 100 caracteres en tu motivación.');
+                isValid = false;
+            }
+
+            if (!isValid) {
+                return;
+            }
+
+            // Show loading
+            const submitBtn = document.getElementById('submitBtn');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<div class="loading-spinner"></div> Enviando...';
+            submitBtn.querySelector('.loading-spinner').style.display = 'block';
+
+            // Simulate API call
+            setTimeout(() => {
+                document.getElementById('successMessage').classList.add('show');
+                this.reset();
+                document.getElementById('cvFileName').innerHTML = '';
+                document.getElementById('progressFill').style.width = '0%';
+                document.getElementById('progressText').textContent = 'Completa el formulario: 0%';
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<span>Enviar mi Aplicación</span><span class="material-symbols-outlined">send</span>';
+                
+                // Clear draft
+                localStorage.removeItem('jobApplicationDraft');
+                
+                // Scroll to success message
+                document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth', block: 'center' });
+                
+                setTimeout(() => {
+                    document.getElementById('successMessage').classList.remove('show');
+                }, 7000);
+            }, 2000);
+        });
+
+        // FAQ toggle
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            faqItem.classList.toggle('active');
+        }
+
+        // Filter jobs
+        function filterJobs() {
+            const area = document.getElementById('filterArea').value;
+            const mode = document.getElementById('filterMode').value;
+            const city = document.getElementById('filterCity').value;
+            
+            const jobs = document.querySelectorAll('.job-card');
+            
+            jobs.forEach(job => {
+                const jobArea = job.dataset.area;
+                const jobMode = job.dataset.mode;
+                const jobCity = job.dataset.city;
+                
+                let show = true;
+                
+                if (area && jobArea !== area) show = false;
+                if (mode && jobMode !== mode) show = false;
+                if (city && jobCity !== city) show = false;
+                
+                job.style.display = show ? 'block' : 'none';
+            });
+        }
+
+        // Video placeholder
+        function playVideo() {
+            alert('Integración de video pendiente');
+        }
+
+        // Newsletter subscription
+        function subscribeAlerts(e) {
+            e.preventDefault();
+            const email = e.target.querySelector('input[type="email"]').value;
+            alert('¡Gracias por suscribirte! Te notificaremos sobre nuevas vacantes.');
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>
